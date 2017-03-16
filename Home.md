@@ -1,5 +1,5 @@
 Uses:
-amCharts
-jqPlot
-HighCharts
-Chart.js
++ amCharts
++ jqPlot
++ HighCharts
++ Chart.js
